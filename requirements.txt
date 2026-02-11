@@ -1,0 +1,18 @@
+# Core AutoGen packages
+autogen-agentchat>=0.5.0
+autogen-core>=0.5.0
+autogen-ext[openai]>=0.5.0
+
+# AutoGen Studio (for full UI and serving mode)
+autogenstudio>=0.4.0
+
+# Server
+uvicorn>=0.30.0
+fastapi>=0.115.0
+
+# Configuration and serialization
+pyyaml>=6.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
